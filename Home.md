@@ -2,6 +2,7 @@ Welcome to the tic-tac-toe wiki!
 
 Features
 - Den räknar resultat för X och O.
+
 ´´´
   if (line.equals("XXX")) {
                 JOptionPane.showMessageDialog(null, "Spelare X vann!");
