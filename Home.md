@@ -22,6 +22,15 @@ Features
         }
 
 ```
-
-
 - Random spelare börjar.
+```
+   public void startSpelare() {
+        if (random.nextBoolean()) {
+            spelareX = true;
+            TurnStarter.setText("SPELARE X BÖRJAR");
+        } else {
+            spelareX = false;
+            TurnStarter.setText("SPELARE O BÖRJAR");
+        }
+    }
+```
